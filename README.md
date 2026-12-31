@@ -30,7 +30,7 @@ Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-
 | [5](ejercicios/05-declaracion-multiple-y-constantes.md) | 8 | Declaración múltiple y constantes | Completado |
 | [6](ejercicios/06-math-promocion-y-api.md) | 9 | Math, promoción de tipos y API | Completado |
 | [7](ejercicios/07-casting-y-math.md) | 10 | Clase Math, casting y API | Completado |
-| 8 | 11 | Math, BigInteger y métodos comunes | Pendiente |
+| [8](ejercicios/08-metodos-math-biginteger-y-aleatorios.md) | 11 | Math, BigInteger y números aleatorios | Completado |
 | 9 | 12 | Manipulación de cadenas y String | Pendiente |
 | 10 | 13 | API y paquetes | Pendiente |
 | 11 | 14 | Entrada y salida de datos | Pendiente |
