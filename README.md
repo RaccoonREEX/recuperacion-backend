@@ -1,0 +1,48 @@
+# Recuperación backend
+
+Ejercicios de Java correspondientes al bloque **Fundamentos y estructuras básicas del lenguaje** del [curso de Píldoras Informáticas](https://www.pildorasinformaticas.es/app/#component=course&action=course&id=29634).
+
+Cada ejercicio tiene su propio paquete, código comentado y una explicación para repasarlo y ejecutarlo por separado. La numeración de este repositorio empieza en 1 y corresponde a los vídeos 4 al 26 del curso.
+
+## Requisitos y ejecución
+
+Se utiliza el JDK 17 o posterior. No se necesitan bibliotecas externas.
+
+Desde la carpeta principal del proyecto, para compilar y ejecutar el primer ejercicio:
+
+```sh
+javac -encoding UTF-8 -d build src/ejercicio01/PrimeraClase.java
+java -cp build ejercicio01.PrimeraClase
+```
+
+En Eclipse se puede crear un proyecto Java, incorporar la carpeta `src` y ejecutar la clase de cada ejercicio mediante **Run As > Java Application**.
+
+## Ejercicios
+
+| Ejercicio | Vídeo | Tema | Estado |
+| --- | --- | --- | --- |
+| [1](ejercicios/01-estructura-principal.md) | 4 | Estructuras principales y anatomía de un programa | Completado |
+| 2 | 5 | Variables, tipos de datos e inferencia de tipos | Pendiente |
+| 3 | 6 | Estructuras principales III | Pendiente |
+| 4 | 7 | Operadores en Java | Pendiente |
+| 5 | 8 | Declaración múltiple y constantes | Pendiente |
+| 6 | 9 | Clase Math y API | Pendiente |
+| 7 | 10 | Clase Math, casting y API | Pendiente |
+| 8 | 11 | Math, BigInteger y métodos comunes | Pendiente |
+| 9 | 12 | Manipulación de cadenas y String | Pendiente |
+| 10 | 13 | API y paquetes | Pendiente |
+| 11 | 14 | Entrada y salida de datos | Pendiente |
+| 12 | 15 | Entrada y salida de datos II | Pendiente |
+| 13 | 16 | Condicionales I | Pendiente |
+| 14 | 17 | Condicionales II | Pendiente |
+| 15 | 18 | Bucles I | Pendiente |
+| 16 | 19 | Bucles II | Pendiente |
+| 17 | 20 | Bucles III | Pendiente |
+| 18 | 21 | Bucles IV | Pendiente |
+| 19 | 22 | Bucles V | Pendiente |
+| 20 | 23 | Arrays I | Pendiente |
+| 21 | 24 | Arrays II y bucle for-each | Pendiente |
+| 22 | 25 | Arrays bidimensionales I | Pendiente |
+| 23 | 26 | Arrays bidimensionales II | Pendiente |
+
+La sección de programación orientada a objetos queda fuera del alcance inicial.

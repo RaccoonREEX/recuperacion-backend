@@ -1,0 +1,14 @@
+# Archivos generados al compilar Java.
+*.class
+build/
+bin/
+out/
+
+# Configuración local de los entornos de desarrollo.
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
