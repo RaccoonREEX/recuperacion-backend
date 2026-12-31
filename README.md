@@ -22,7 +22,7 @@ En Eclipse se puede crear un proyecto Java, incorporar la carpeta `src` y ejecut
 | Ejercicio | Vídeo | Tema | Estado |
 | --- | --- | --- | --- |
 | [1](ejercicios/01-estructura-principal.md) | 4 | Estructuras principales y anatomía de un programa | Completado |
-| 2 | 5 | Variables, tipos de datos e inferencia de tipos | Pendiente |
+| [2](ejercicios/02-tipos-y-variables.md) | 5 | Variables, tipos de datos e inferencia de tipos | Completado |
 | 3 | 6 | Estructuras principales III | Pendiente |
 | 4 | 7 | Operadores en Java | Pendiente |
 | 5 | 8 | Declaración múltiple y constantes | Pendiente |
