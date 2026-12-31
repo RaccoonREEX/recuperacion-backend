@@ -28,7 +28,7 @@ Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-
 | [3](ejercicios/03-uso-variables-y-comentarios.md) | 6 | Uso de variables, inferencia y comentarios | Completado |
 | [4](ejercicios/04-operadores.md) | 7 | Operadores en Java | Completado |
 | [5](ejercicios/05-declaracion-multiple-y-constantes.md) | 8 | Declaración múltiple y constantes | Completado |
-| 6 | 9 | Clase Math y API | Pendiente |
+| [6](ejercicios/06-math-promocion-y-api.md) | 9 | Math, promoción de tipos y API | Completado |
 | 7 | 10 | Clase Math, casting y API | Pendiente |
 | 8 | 11 | Math, BigInteger y métodos comunes | Pendiente |
 | 9 | 12 | Manipulación de cadenas y String | Pendiente |
