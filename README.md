@@ -29,7 +29,7 @@ Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-
 | [4](ejercicios/04-operadores.md) | 7 | Operadores en Java | Completado |
 | [5](ejercicios/05-declaracion-multiple-y-constantes.md) | 8 | Declaración múltiple y constantes | Completado |
 | [6](ejercicios/06-math-promocion-y-api.md) | 9 | Math, promoción de tipos y API | Completado |
-| 7 | 10 | Clase Math, casting y API | Pendiente |
+| [7](ejercicios/07-casting-y-math.md) | 10 | Clase Math, casting y API | Completado |
 | 8 | 11 | Math, BigInteger y métodos comunes | Pendiente |
 | 9 | 12 | Manipulación de cadenas y String | Pendiente |
 | 10 | 13 | API y paquetes | Pendiente |
