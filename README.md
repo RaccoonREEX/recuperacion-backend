@@ -17,6 +17,8 @@ java -cp build ejercicio01.PrimeraClase
 
 En Eclipse se puede crear un proyecto Java, incorporar la carpeta `src` y ejecutar la clase de cada ejercicio mediante **Run As > Java Application**.
 
+Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-8` para mantener la salida en UTF-8 también al utilizar Java 17 en Windows.
+
 ## Ejercicios
 
 | Ejercicio | Vídeo | Tema | Estado |
@@ -24,7 +26,7 @@ En Eclipse se puede crear un proyecto Java, incorporar la carpeta `src` y ejecut
 | [1](ejercicios/01-estructura-principal.md) | 4 | Estructuras principales y anatomía de un programa | Completado |
 | [2](ejercicios/02-tipos-y-variables.md) | 5 | Variables, tipos de datos e inferencia de tipos | Completado |
 | [3](ejercicios/03-uso-variables-y-comentarios.md) | 6 | Uso de variables, inferencia y comentarios | Completado |
-| 4 | 7 | Operadores en Java | Pendiente |
+| [4](ejercicios/04-operadores.md) | 7 | Operadores en Java | Completado |
 | 5 | 8 | Declaración múltiple y constantes | Pendiente |
 | 6 | 9 | Clase Math y API | Pendiente |
 | 7 | 10 | Clase Math, casting y API | Pendiente |
