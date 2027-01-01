@@ -38,7 +38,7 @@ Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-
 | [13](ejercicios/13-condicionales-if.md) | 16 | Mayoría de edad y tramos con if y else if | Completado |
 | [14](ejercicios/14-ternario-y-switch.md) | 17 | Operador ternario y dos formas de usar switch | Completado |
 | [15](ejercicios/15-break-y-while.md) | 18 | El efecto de break y el bucle while | Completado |
-| 16 | 19 | Bucles II | Pendiente |
+| [16](ejercicios/16-juego-aleatorio.md) | 19 | Adivinar un número del 1 al 100 | Completado |
 | 17 | 20 | Bucles III | Pendiente |
 | 18 | 21 | Bucles IV | Pendiente |
 | 19 | 22 | Bucles V | Pendiente |
