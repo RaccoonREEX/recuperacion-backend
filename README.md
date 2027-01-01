@@ -36,7 +36,7 @@ Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-
 | [11](ejercicios/11-entrada-datos-scanner.md) | 14 | Entrada y salida de datos con Scanner | Completado |
 | [12](ejercicios/12-entrada-datos-ventanas.md) | 15 | Entrada de datos con Scanner y JOptionPane | Completado |
 | [13](ejercicios/13-condicionales-if.md) | 16 | Mayoría de edad y tramos con if y else if | Completado |
-| 14 | 17 | Condicionales II | Pendiente |
+| [14](ejercicios/14-ternario-y-switch.md) | 17 | Operador ternario y dos formas de usar switch | Completado |
 | 15 | 18 | Bucles I | Pendiente |
 | 16 | 19 | Bucles II | Pendiente |
 | 17 | 20 | Bucles III | Pendiente |

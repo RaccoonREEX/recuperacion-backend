@@ -1,0 +1,21 @@
+package ejercicio14;
+
+import java.util.Scanner;
+
+public class OperatorTernario {
+    public static void main(String[] args) {
+        Scanner entrada = new Scanner(System.in);
+        System.out.println("Introduce tu edad, por favor");
+        int edad = entrada.nextInt();
+
+        // La misma elección escrita con dos ramas:
+        // if (edad < 18) {
+        //     System.out.println("Eres menor de edad");
+        // } else {
+        //     System.out.println("Eres mayor de edad");
+        // }
+        String resultado = edad < 18 ? "Eres menor de edad" : "Eres mayor de edad";
+        System.out.println(resultado);
+        entrada.close();
+    }
+}
