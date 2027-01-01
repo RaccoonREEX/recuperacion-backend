@@ -34,7 +34,7 @@ Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-
 | [9](ejercicios/09-manipulacion-cadenas.md) | 12 | Manipulación de cadenas y String | Completado |
 | [10](ejercicios/10-api-y-paquetes.md) | 13 | API, paquetes e inmutabilidad de String | Completado |
 | [11](ejercicios/11-entrada-datos-scanner.md) | 14 | Entrada y salida de datos con Scanner | Completado |
-| 12 | 15 | Entrada y salida de datos II | Pendiente |
+| [12](ejercicios/12-entrada-datos-ventanas.md) | 15 | Entrada de datos con Scanner y JOptionPane | Completado |
 | 13 | 16 | Condicionales I | Pendiente |
 | 14 | 17 | Condicionales II | Pendiente |
 | 15 | 18 | Bucles I | Pendiente |
