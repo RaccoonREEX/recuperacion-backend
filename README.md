@@ -35,7 +35,7 @@ Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-
 | [10](ejercicios/10-api-y-paquetes.md) | 13 | API, paquetes e inmutabilidad de String | Completado |
 | [11](ejercicios/11-entrada-datos-scanner.md) | 14 | Entrada y salida de datos con Scanner | Completado |
 | [12](ejercicios/12-entrada-datos-ventanas.md) | 15 | Entrada de datos con Scanner y JOptionPane | Completado |
-| 13 | 16 | Condicionales I | Pendiente |
+| [13](ejercicios/13-condicionales-if.md) | 16 | Mayoría de edad y tramos con if y else if | Completado |
 | 14 | 17 | Condicionales II | Pendiente |
 | 15 | 18 | Bucles I | Pendiente |
 | 16 | 19 | Bucles II | Pendiente |
