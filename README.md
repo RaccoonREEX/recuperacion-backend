@@ -42,7 +42,7 @@ Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-
 | [17](ejercicios/17-do-while.md) | 20 | Primera iteración con do-while | Completado |
 | [18](ejercicios/18-for-y-correo.md) | 21 | Repeticiones y búsqueda de una arroba | Completado |
 | [19](ejercicios/19-correo-y-factorial.md) | 22 | Contar arrobas y calcular factoriales | Completado |
-| 20 | 23 | Arrays I | Pendiente |
+| [20](ejercicios/20-arrays-inicializacion-y-longitud.md) | 23 | Crear arrays, inicializarlos y recorrerlos con length | Completado |
 | 21 | 24 | Arrays II y bucle for-each | Pendiente |
 | 22 | 25 | Arrays bidimensionales I | Pendiente |
 | 23 | 26 | Arrays bidimensionales II | Pendiente |
