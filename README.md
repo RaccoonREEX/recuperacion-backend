@@ -39,7 +39,7 @@ Los comandos de las lecciones que imprimen tildes incluyen `-Dfile.encoding=UTF-
 | [14](ejercicios/14-ternario-y-switch.md) | 17 | Operador ternario y dos formas de usar switch | Completado |
 | [15](ejercicios/15-break-y-while.md) | 18 | El efecto de break y el bucle while | Completado |
 | [16](ejercicios/16-juego-aleatorio.md) | 19 | Adivinar un número del 1 al 100 | Completado |
-| 17 | 20 | Bucles III | Pendiente |
+| [17](ejercicios/17-do-while.md) | 20 | Primera iteración con do-while | Completado |
 | 18 | 21 | Bucles IV | Pendiente |
 | 19 | 22 | Bucles V | Pendiente |
 | 20 | 23 | Arrays I | Pendiente |
